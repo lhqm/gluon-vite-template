@@ -17,7 +17,7 @@ const isDev = nodeEnv === 'dev';
   if (browsers.length > 0) {
     // use argv as browsers to use
     for (const forceBrowser of browsers) {
-      mainWindow= await Gluon.open(isDev?'http://www.baidu.com':'./dist/index.html', {
+      mainWindow= await Gluon.open(isDev?'http://localhost:5173':'./dist/index.html', {
         windowSize: [ 800, 500 ],
         allowHTTP:true,
         forceBrowser
@@ -25,7 +25,7 @@ const isDev = nodeEnv === 'dev';
     }
     return;
   }
-  mainWindow = await Gluon.open(isDev?'http://www.baidu.com':'./dist/index.html', {
+  mainWindow = await Gluon.open(isDev?'http://localhost:5173':'./dist/index.html', {
     windowSize: [ 800, 500 ],
     allowHTTP:true
   });
