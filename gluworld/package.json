@@ -1,0 +1,11 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@gluon-framework/glugun": "^4.1.0",
+    "@gluon-framework/gluon": "^0.14.0",
+    "chrome-remote-interface": "^0.33.3"
+  },
+  "scripts": {
+    "dev": "node . --NODE_ENV=dev"
+  }
+}
